@@ -1,0 +1,193 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>钟尉 | 视觉设计作品集</title><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@400;600;800&display=swap');*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#101110;color:#f2f1e9;font-family:'DM Sans','Microsoft YaHei',sans-serif}a{color:inherit;text-decoration:none}nav{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #ffffff25;position:absolute;width:100%;z-index:2}.brand{font-weight:800;letter-spacing:.1em}.navlinks{display:flex;gap:32px;font-size:14px;color:#ddd}.hero{min-height:100vh;padding:160px 6% 55px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}.hero:before{content:'';position:absolute;width:52vw;height:52vw;border-radius:50%;right:-5%;top:7%;background:radial-gradient(circle at 35% 30%,#a7f36e,#658b44 24%,#24391f 48%,transparent 70%);filter:blur(3px);opacity:.8;animation:float 8s ease-in-out infinite;pointer-events:none}@keyframes float{50%{transform:translate(-3%,4%) scale(1.04)}}.eyebrow,.meta{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#b6c5a9}.hero h1{position:relative;font:800 clamp(68px,11vw,170px)/.91 Manrope,sans-serif;letter-spacing:-.075em;margin:35px 0}.hero h1 span{color:#b8f48b}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px;position:relative}.intro{font-size:clamp(18px,2vw,25px);line-height:1.7;max-width:490px;color:#d5d7cd}.pill{display:inline-block;border:1px solid #b7f18a;border-radius:100px;padding:15px 24px;color:#c2f59c;transition:.3s}.pill:hover{background:#b7f18a;color:#101110}.section{padding:120px 6%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:65px}.section h2{font:600 clamp(48px,7vw,100px)/1 Manrope,sans-serif;letter-spacing:-.06em;margin:20px 0}.section-head p{max-width:350px;color:#a7aaa1;line-height:1.8}.gallery{display:grid;grid-template-columns:1fr 1fr;gap:65px 24px}.work:nth-child(3n+1){grid-column:span 2}.frame{height:480px;background:#242724;overflow:hidden;cursor:zoom-in}.work:nth-child(3n+1) .frame{height:650px}.frame img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}.frame:hover img{transform:scale(1.035)}.caption{display:flex;justify-content:space-between;padding:18px 0;color:#d5d7cd}.caption small{color:#888}.about{background:#c2f49b;color:#172016;display:grid;grid-template-columns:1fr 1fr;gap:50px}.about .meta{color:#4a6941}.about p{font-size:clamp(20px,2.4vw,32px);line-height:1.65;margin:0}.about .pill{border-color:#172016;color:#172016;margin-top:30px}.about .pill:hover{background:#172016;color:#c2f49b}footer{padding:70px 6%;display:flex;justify-content:space-between;color:#aaa}dialog{width:min(95vw,1100px);max-height:94vh;border:0;padding:0;background:#171917;color:white}dialog::backdrop{background:#000e}dialog img{display:block;width:100%;height:auto}dialog button{position:sticky;float:right;top:15px;margin:15px;border:0;border-radius:50%;width:45px;height:45px;font-size:24px;cursor:pointer;background:#c2f49b}.reveal{opacity:0;transform:translateY(35px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}@media(max-width:700px){nav{height:70px}.navlinks{gap:15px}.hero{min-height:85vh;padding-top:150px}.hero:before{width:100vw;height:100vw;top:20%;right:-30%}.hero-bottom,.section-head{display:block}.hero h1{font-size:18vw}.section{padding:80px 6%}.gallery{display:block}.work{margin-bottom:45px}.frame,.work:nth-child(3n+1) .frame{height:350px}.about{display:block}.about p{margin-top:35px}footer{display:block;line-height:2}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+body{background:#120f0b;color:#f4ece2}#particle-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}nav,main,footer{position:relative;z-index:1}nav{position:absolute}.hero:before{display:none}.hero{background:linear-gradient(90deg,rgba(18,15,11,.42),transparent 70%)}.hero h1 span{color:#d9b892}.pill{border-color:#d9b892;color:#ead2b5}.pill:hover{background:#d9b892;color:#120f0b}.section:not(.about){background:linear-gradient(#120f0b99,#120f0bbb)}.about{background:#d9b892;color:#211810}.about .meta{color:#6a503a}.about .pill{border-color:#211810;color:#211810}.about .pill:hover{background:#211810;color:#d9b892}.frame{position:relative}.frame:after{content:'点击查看';position:absolute;bottom:18px;right:18px;background:#120f0bd9;padding:10px 15px;border-radius:30px;font-size:13px;opacity:0;transition:opacity .3s}.frame:hover:after,.frame:focus:after{opacity:1}.ticker{overflow:hidden;border-block:1px solid #ffffff30;background:#120f0ba8;padding:20px 0}.ticker-track{display:flex;width:max-content;animation:ticker 28s linear infinite;font:600 clamp(32px,6vw,80px)/1 Manrope,sans-serif;letter-spacing:-.04em}.ticker-track span{padding-right:1em;white-space:nowrap}.ticker-track span:nth-child(even){color:transparent;-webkit-text-stroke:1px #d9b892}.ticker:hover .ticker-track{animation-play-state:paused}@keyframes ticker{to{transform:translateX(-50%)}}#cursor-dot{position:fixed;left:-50px;top:-50px;width:16px;height:16px;border-radius:50%;background:#fff;mix-blend-mode:difference;z-index:100;pointer-events:none;transform:translate(-50%,-50%);transition:width .25s,height .25s}#cursor-dot.active{width:60px;height:60px}#loader-screen{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:#120f0b;color:#f4ece2;letter-spacing:.2em;transition:opacity .8s,visibility .8s}#loader-screen.done{opacity:0;visibility:hidden}.hero h1,.hero .intro{animation:rise 1.2s both;animation-delay:.3s}.hero .intro{animation-delay:.6s}@keyframes rise{from{opacity:0;transform:translateY(45px)}to{opacity:1;transform:none}}@media(max-width:768px){#cursor-dot{display:none}}@media(prefers-reduced-motion:reduce){#loader-screen{display:none}.ticker-track{animation:none}.hero h1,.hero .intro{animation:none}}
+
+.category-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.category-card{background:transparent;color:inherit;border:0;text-align:left;padding:0;cursor:pointer;font:inherit}.category-cover{height:360px;overflow:hidden;background:#25211e;position:relative}.category-cover img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s,opacity .4s}.category-card:hover img,.category-card:focus-visible img{transform:scale(1.045);opacity:.8}.category-cover:after{content:'查看分类';position:absolute;bottom:18px;right:18px;padding:10px 15px;border-radius:30px;background:#120f0bd9;color:#fff;font-size:13px}.category-label{display:flex;justify-content:space-between;align-items:center;padding:19px 0;border-bottom:1px solid #ffffff30}.category-label strong{font-size:20px}.category-label small{color:#aaa}.category-toolbar{display:flex;align-items:center;justify-content:space-between;margin:0 0 32px}.category-toolbar button{background:transparent;color:#ead2b5;border:1px solid #d9b892;border-radius:30px;padding:12px 20px;font:inherit;cursor:pointer}.category-toolbar h3{font-size:clamp(28px,4vw,48px);margin:0}.category-view[hidden],.category-grid[hidden]{display:none}@media(max-width:800px){.category-grid{grid-template-columns:repeat(2,1fr)}.category-cover{height:280px}}@media(max-width:480px){.category-grid{grid-template-columns:1fr}.category-cover{height:320px}}
+
+/* Circular category carousel */
+.category-grid:not([hidden]){display:block;position:relative;max-width:1050px;margin:0 auto;text-align:center}.category-orbit{position:relative;height:clamp(350px,46vw,520px);overflow:hidden;perspective:1000px}.category-orbit:before{content:'';position:absolute;left:50%;top:48%;width:min(70%,720px);height:36%;border:1px solid #d9b89235;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}.category-card{position:absolute;left:50%;top:45%;width:clamp(112px,23vw,270px);transform:translate(-50%,-50%) translateX(calc(var(--offset) * clamp(92px, 18vw, 205px))) scale(var(--scale));opacity:var(--opacity);z-index:var(--layer);transition:transform .65s cubic-bezier(.22,1,.36,1),opacity .45s;outline-offset:6px;text-align:center}.category-cover{width:100%;height:auto!important;aspect-ratio:1;border-radius:50%;border:1px solid #e8d1b477;box-shadow:0 16px 60px #0008}.category-cover img{object-position:top}.category-cover:after{display:none}.category-label{display:block;border:0;padding:16px 0}.category-label strong,.category-label small{display:block}.category-label strong{font-size:clamp(15px,2vw,22px)}.category-label small{margin-top:5px}.carousel-controls{display:flex;justify-content:center;align-items:center;gap:24px;margin-top:0}.carousel-controls button{width:48px;height:48px;border:1px solid #d9b89280;color:#ead2b5;border-radius:50%;background:#211b16;font-size:22px;cursor:pointer}.carousel-controls button:hover{background:#d9b892;color:#120f0b}.carousel-hint{min-width:140px;color:#b9aa99;font-size:14px}.category-card:focus-visible,.carousel-controls button:focus-visible{outline:2px solid #f4ece2}.category-card[data-active="false"] .category-label{opacity:.65}@media(max-width:600px){.category-orbit{height:340px}.category-card{width:145px;transform:translate(-50%,-50%) translateX(calc(var(--offset) * 105px)) scale(var(--scale))}.category-orbit:before{width:90%}.carousel-controls{gap:12px}}
+
+/* Iridescent light and deep-space blue */
+body{background:#0b1033;color:#f4f5ff}nav{border-color:#cbd5ff33;background:linear-gradient(180deg,#0c123eb3,transparent)}.brand{color:#fff;letter-spacing:.12em}.navlinks{color:#e0e6ff}.navlinks a:hover{color:#81e9ff}.hero{background:radial-gradient(ellipse at 75% 36%,#3559c25c 0%,#17205244 36%,#0b1033d9 78%),linear-gradient(145deg,#151a49,#0a1033 70%)}.hero:before{display:block;width:min(70vw,850px);height:min(70vw,850px);top:7%;right:-8%;opacity:.75;filter:blur(8px);background:radial-gradient(ellipse at 35% 35%,#efffff 0%,#93f6ff 5%,#155ffb 12%,#913cff 19%,#ff59c7 25%,#243fc4 32%,#151a4f 43%,transparent 69%);mix-blend-mode:screen}.hero h1{color:#f4f6ff;text-shadow:0 2px 35px #587fff55}.hero h1 span{color:transparent;background:linear-gradient(110deg,#f7fbff 2%,#95e5ff 30%,#7b8bff 55%,#e27eff 83%,#fff);-webkit-background-clip:text;background-clip:text}.eyebrow,.meta{color:#96c8ff}.intro{color:#d8defb}.pill{border-color:#87adff;color:#eff6ff;background:linear-gradient(110deg,#516cf355,#8e4dc044);box-shadow:inset 0 1px #ffffff45,0 0 25px #3164ed35}.pill:hover{background:#eef5ff;color:#151a49;box-shadow:0 0 35px #65bbff99}.section:not(.about){background:linear-gradient(180deg,#101742ed,#101637ef 50%,#0c1234f5)}.section-head p{color:#b6c5ee}.ticker{border-color:#a5bfff38;background:#161e52}.ticker-track{color:#eef5ff}.ticker-track span:nth-child(even){-webkit-text-stroke:1px #9fbbff}.category-orbit:before{border-color:#8fb6ff77;box-shadow:0 0 25px #365cff44,inset 0 0 22px #5a8cff33}.category-cover{background:#172454;border-color:#b7d5ff99;box-shadow:0 18px 50px #020725c9,0 0 0 5px #708bff1f,0 0 30px #355aff4d}.category-card[data-active="true"] .category-cover{border-color:#d5efff;box-shadow:0 18px 55px #020725d9,0 0 0 5px #9aa8ff2b,0 0 40px #5acfff78}.category-cover:before{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;border-radius:50%;background:linear-gradient(135deg,#f2f8ff55,transparent 28%,transparent 65%,#8a5cff33)}.category-label strong{color:#f2f5ff}.category-label small,.carousel-hint{color:#aabce9}.carousel-controls button,.category-toolbar button{border-color:#99b6ff99;color:#edf5ff;background:linear-gradient(135deg,#33477e,#1a2255);box-shadow:inset 0 1px #ffffff42,0 0 18px #446bfa33}.carousel-controls button:hover,.category-toolbar button:hover{background:#d8eaff;color:#111a46}.frame{background:#1e2d60;border:1px solid #a2bdff42;box-shadow:0 18px 45px #050b2d8c}.frame:after{background:#1b2454e8}.caption{color:#e8edff}.caption small{color:#a5b7e8}.about{background:linear-gradient(130deg,#e7ebfa,#dbe4fb 55%,#e8dff7);color:#141942;position:relative;overflow:hidden}.about:after{content:'';position:absolute;width:360px;height:360px;right:-90px;bottom:-180px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0%,#61e5ff 10%,#3347df 30%,#ae39d5 49%,#151b51 70%);filter:blur(4px);opacity:.65;pointer-events:none}.about>*{position:relative;z-index:1}.about .meta{color:#536caa}.about .pill{border-color:#667dbb;color:#1c2b62;background:#ffffff55}.about .pill:hover{background:#202c68;color:#fff}footer{background:#080d2b;color:#aebbe3}footer strong{color:#eaf0ff}dialog{background:#10183d;color:#f7f8ff}dialog button{background:#cbdcff;color:#121a43}#loader-screen{background:#0b1033;color:#eaf3ff}::selection{background:#97b9ff;color:#0b1033}
+
+/* Unify portfolio covers with the iridescent visual language. */
+.category-cover{isolation:isolate;background:radial-gradient(circle at 35% 28%,#4f7fe2,#171f60 58%,#0b123a);border-color:#a7caff70;box-shadow:0 18px 55px #030827bb,0 0 0 5px #7b9cff1c,0 0 32px #5576ff38}
+.category-cover img{opacity:.4;filter:grayscale(1) contrast(1.05);mix-blend-mode:screen;object-position:50% 12%;transition:transform .7s,opacity .4s}
+.category-card:hover .category-cover img,.category-card:focus-visible .category-cover img{opacity:.55}
+.category-cover:before{z-index:2;background:radial-gradient(ellipse at 29% 20%,#f5ffffbb 0%,#a7dfff66 5%,transparent 22%),linear-gradient(132deg,#58b7ff50 6%,transparent 35%,#5951dc4d 68%,#d45cff52 100%),linear-gradient(0deg,#0b1247d9,transparent 65%);box-shadow:inset 0 0 28px #95baff35,inset -8px -12px 25px #080d3d80}
+.category-card[data-active="true"] .category-cover{border-color:#c4e5ff;box-shadow:0 18px 55px #030827c9,0 0 0 5px #9caeff24,0 0 38px #72aaff72}
+.category-card[data-active="true"] .category-cover img{opacity:.52}
+.category-label strong{font-weight:600;letter-spacing:.04em;color:#eaf2ff;text-shadow:0 0 18px #8fb7ff55}.category-label small{color:#a5bde9}.category-card[data-active="false"] .category-label{opacity:.8}
+
+/* Cyberpunk visual system */
+body{background:#08090f;color:#f2f5f8}nav{height:76px;background:#090b12e8;border-bottom:1px solid #45e8f150;backdrop-filter:blur(16px)}.brand{color:#fff;letter-spacing:.17em}.brand:before{content:'◆';color:#52f9f0;margin-right:10px;text-shadow:0 0 15px #52f9f0}.navlinks{color:#c8d3dd}.navlinks a:hover{color:#5bf9ee;text-shadow:0 0 14px #4ffcf0}.hero{background:radial-gradient(ellipse at 75% 30%,#7c1b7938,transparent 45%),radial-gradient(ellipse at 75% 75%,#00bccc25,transparent 42%),linear-gradient(140deg,#08090e,#10121e 70%,#08090e)}.hero:before{opacity:.7;filter:blur(13px);background:radial-gradient(ellipse at 36% 36%,#fff 0%,#9bfffa 3%,#06d9ee 10%,#173be1 18%,#a71af2 25%,#fc2baf 30%,#1a123b 43%,transparent 67%)}.hero:after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(#7dfbf508 1px,transparent 1px),linear-gradient(90deg,#7dfbf508 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(90deg,transparent,#000)}.hero h1{font-weight:800;letter-spacing:-.075em;color:#f3f5f7;text-transform:uppercase;text-shadow:3px 2px #f42cb626,-3px -2px #31e5ed25}.hero h1 span{color:transparent;background:linear-gradient(95deg,#f3ffff 0%,#54f4ee 30%,#a49bff 65%,#ff4ad8 100%);-webkit-background-clip:text;background-clip:text}.eyebrow,.meta{color:#63edea;letter-spacing:.2em}.eyebrow:before,.meta:before{content:'// ';color:#ff47c8}.intro{color:#c1cad6}.pill{border:1px solid #56e8e5;border-radius:0;color:#eaffff;background:#061a20b8;box-shadow:inset 3px 0 #52e7e2,0 0 24px #00e9e624;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,12px 100%,0 calc(100% - 12px))}.pill:hover{background:#58f3e9;color:#080b10;box-shadow:0 0 30px #39f9eab5}.section:not(.about){background:linear-gradient(180deg,#0b0e18f5,#090a11f8)}.section h2{color:#f3f5f7;letter-spacing:-.065em}.section-head p{color:#aebac7}.ticker{background:#0d1119;border-top:1px solid #42ebe56e;border-bottom:1px solid #42ebe56e}.ticker-track{color:#f0f3f5}.ticker-track span:nth-child(even){color:transparent;-webkit-text-stroke:1px #ff4ccc}.category-orbit:before{border-color:#56e9e370;box-shadow:0 0 25px #16e6e52d,inset 0 0 22px #ff3cc822}.category-cover{background:radial-gradient(circle at 30% 25%,#16424e,#13152e 58%,#06080f);border-color:#57eae775;box-shadow:0 18px 55px #000c,0 0 0 4px #39d6d519,0 0 28px #10dce02b}.category-cover:before{background:radial-gradient(ellipse at 29% 20%,#e8fffd88 0%,#70fff64a 5%,transparent 23%),linear-gradient(132deg,#3dfaff35,transparent 35%,#6237bd50 68%,#fb32bd45),linear-gradient(0deg,#080d19d9,transparent 65%);box-shadow:inset 0 0 28px #5df5ef26,inset -8px -12px 25px #05071290}.category-card[data-active="true"] .category-cover{border-color:#68fff5;box-shadow:0 18px 55px #000c,0 0 0 4px #63fff321,0 0 35px #1fe5ec70}.category-label strong{color:#f2f5f6;text-shadow:0 0 18px #66f7f555}.category-label small,.carousel-hint{color:#8eabb2}.carousel-controls button,.category-toolbar button{border-radius:0;border-color:#4cdbdc85;background:#101820;color:#dfffff;box-shadow:inset 0 1px #6df9f329,0 0 18px #12d9e022}.carousel-controls button:hover,.category-toolbar button:hover{background:#58f3e9;color:#080b10}.frame{background:#101721;border:1px solid #56d5d43f;box-shadow:0 18px 45px #0009}.frame:after{background:#080d15e8;color:#7dfbf2;border:1px solid #58e6e5;border-radius:0}.caption{color:#e1ebed;border-bottom:1px solid #54e3e22e}.caption small{color:#7ea7ad}.about{background:linear-gradient(125deg,#121722,#12101f 55%,#1b1024);color:#f1f5f7;border-top:1px solid #4debe43c}.about:after{background:radial-gradient(circle at 35% 30%,#efffff,#4af5f0 10%,#1453e2 30%,#f333c0 49%,#131029 70%);opacity:.45}.about .meta{color:#64efea}.about .pill{border-color:#56e8e5;color:#eaffff;background:#061a20b8}.about .pill:hover{background:#58f3e9;color:#080b10}footer{background:#07080d;color:#9baab2;border-top:1px solid #59ece73b}footer strong{color:#e9fafa}dialog{background:#090d15;color:#efffff;border:1px solid #59efea66}dialog button{background:#6bf4e9;color:#0b1014;border-radius:0}#loader-screen{background:#07080e;color:#69f9ef}::selection{background:#ff52ca;color:#08090f}
+
+.hero-shortcuts{position:absolute;top:100px;right:6%;z-index:3;display:flex;gap:10px}.hero-shortcuts a{display:flex;align-items:center;gap:12px;padding:12px 17px;border:1px solid #66f8ee82;background:#0a121bd9;color:#eaffff;font-size:14px;letter-spacing:.08em;transition:background .25s,border-color .25s,box-shadow .25s;clip-path:polygon(0 0,calc(100% - 8px) 0,100% 8px,100% 100%,8px 100%,0 calc(100% - 8px))}.hero-shortcuts a span{font-size:11px;color:#62eee8}.hero-shortcuts a:hover,.hero-shortcuts a:focus-visible{background:#173137;border-color:#70fff5;box-shadow:0 0 22px #41eee944}.hero-shortcuts a:focus-visible{outline:2px solid #fff;outline-offset:3px}@media(max-width:700px){.hero-shortcuts{top:85px;right:6%;gap:7px}.hero-shortcuts a{padding:10px 11px;font-size:13px;gap:6px}.hero{padding-top:170px}}
+</style><link rel="stylesheet" href="hero.css"><link rel="stylesheet" href="categories.css"><link rel="stylesheet" href="theme.css">
+
+<link rel="stylesheet" href="opening.css">
+<link rel="stylesheet" href="layout.css">
+</head><body><canvas id="particle-canvas" aria-hidden="true"></canvas><div id="cursor-dot" aria-hidden="true"></div><div id="loader-screen" aria-hidden="true">ZW DESIGN &nbsp; <span id="load-count">0</span>%</div><main>
+<div id="opening">
+  <section class="video-opening robot-opening" aria-labelledby="opening-title">
+    <div class="robot-stage">
+      <div class="robot-button"><span class="robot-art"><img class="robot-portrait" src="assets/robot-idle-cutout.png" alt="钟尉的机器人角色"></span></div>
+    </div>
+    <div class="opening-footer">
+      <div>
+        <p class="opening-subtitle">钟尉 · 视觉设计作品集</p>
+        <h1 id="opening-title">Hello, I’m<br>Zhong Wei.</h1>
+        <div class="opening-actions">
+          <a class="opening-pill is-dark" href="#work">浏览作品</a>
+          <a class="opening-pill is-outline" href="assets/resume.pdf" target="_blank" rel="noopener">查看简历</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<section class="hero cinematic-hero" id="top" aria-label="钟尉 · 设计作品集">
+
+  <div class="hero-preview">
+    <div class="hero-scenes">
+      <div class="hero-shot shot-model is-user-shot" data-label="AIGC 模特应用" data-caption="AIGC 模特人像" data-title="Imagery|with intent." data-visible><img src="assets/feature-model-user.jpg" alt="AIGC 模特人像" fetchpriority="high"></div>
+      <div class="hero-shot shot-listing is-user-shot" data-label="亚马逊主图与 A+" data-caption="SEEKONE 热风机" data-title="Make it|clear." aria-hidden="true"><img src="assets/feature-heat-gun-user.png" alt="SEEKONE 热风机" decoding="async"></div>
+      <div class="hero-shot shot-brand is-user-shot" data-label="详情页设计" data-caption="ZORIX 电热水壶包装" data-title="Show|the details." aria-hidden="true"><img src="assets/feature-packaging-user.png" alt="ZORIX 电热水壶包装" decoding="async"></div>
+      <div class="hero-shot shot-render is-user-shot" data-label="产品渲染与打光" data-caption="头盔产品渲染" data-title="Shape|the light." aria-hidden="true"><img src="assets/feature-helmet-user.png" alt="头盔产品渲染" decoding="async"></div>
+      <div class="hero-shot shot-photo" data-label="产品摄影与精修" data-title="Design|that sells." aria-hidden="true"><img src="assets/featured-hero-1.webp" alt="产品摄影与精修" decoding="async"></div>
+
+      <div class="hero-shot shot-site" data-label="独立站设计" data-title="Design|for the web." aria-hidden="true"><img src="assets/featured-hero-4.webp" alt="独立站设计" decoding="async"></div>
+    </div>
+    <a class="hero-category-link" href="#work"><span class="hero-shot-label">AIGC 模特人像</span><span aria-hidden="true">↗</span></a>
+  </div>
+
+  <div class="hero-editorial">
+    <div class="eyebrow">钟尉 · 视觉设计作品集</div>
+    <h1>Imagery<br>with intent.</h1>
+    <p class="intro">亚马逊电商视觉设计师 · 3 年经验</p>
+  </div>
+  <div class="hero-playback">
+    <div class="hero-playback-label">
+      <label for="hero-progress">分类预览</label>
+      <span id="hero-scene-count">01 / 06</span>
+    </div>
+    <input id="hero-progress" type="range" min="0" max="500" value="0" step="1" aria-describedby="hero-instructions">
+    <p id="hero-instructions"><span>移动鼠标或</span>拖动进度条切换分类</p>
+  </div>
+  <a class="pill hero-work" href="#work">探索精选作品</a>
+</section>
+<div class="ticker" aria-hidden="true"><div class="ticker-track"><span>VISUAL DESIGN · CREATIVE THINKING ·</span><span>MADE TO BE SEEN ·</span><span>VISUAL DESIGN · CREATIVE THINKING ·</span><span>MADE TO BE SEEN ·</span></div></div>
+
+<section class="section" id="work" aria-labelledby="work-title"><div class="section-head reveal"><div><div class="meta">Selected work / 精选作品</div><h2 id="work-title">Made to<br>be seen.</h2></div><p>点击圆环或分类清单，浏览对应作品。</p></div><div class="category-grid" id="categories"></div><div class="category-view" id="category-view" hidden><div class="category-toolbar"><button id="back-categories" type="button">返回分类</button><h3 id="category-title"></h3></div><div class="gallery" id="gallery"></div></div></section><section class="section about" id="about" aria-labelledby="about-title">
+  <div class="about-inner">
+    <div class="about-heading">
+      <div class="meta">About / 关于我</div>
+      <h2 id="about-title">Let’s make<br>it matter.</h2>
+    </div>
+    <div class="about-profile">
+      <p>我是钟尉，一名拥有 3 年经验的亚马逊电商设计师。关注产品的视觉表达，也相信好的设计能让产品更容易被理解、被记住。</p>
+      <a class="index-row about-resume" href="assets/resume.pdf" target="_blank" rel="noopener">
+        <span><strong>查看完整简历</strong><small lang="en">Résumé · PDF</small></span>
+        <span class="index-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section></main><footer><strong>ZW / DESIGN</strong><span>Portfolio · Visual Design</span><div class="footer-links"><a href="https://github.com/zhongwei12053-prog" target="_blank" rel="noopener noreferrer" aria-label="查看我的 GitHub 主页">GitHub ↗</a><a href="#opening">回到顶部 ↑</a></div></footer><dialog id="viewer"><button aria-label="关闭">×</button><img alt="作品大图"></dialog><script>const gallery=document.querySelector('#gallery'),viewer=document.querySelector('#viewer'), categories=document.querySelector('#categories'),categoryView=document.querySelector('#category-view');const groups=[
+  {name:'亚马逊主图与 A+', en:'Amazon listing & A+ content', ids:[1,2,3,4,5], cover:1},
+  {name:'AIGC 模特应用', en:'AI model imagery', ids:[8], cover:8},
+  {name:'详情页设计', en:'Product detail pages', ids:[10,11,12,13,9], cover:11},
+  {name:'产品摄影与精修', en:'Photography & retouch', ids:[14,15], cover:15},
+  {name:'产品渲染与打光', en:'3D rendering & lighting', ids:[6,7], cover:7},
+  {name:'独立站设计', en:'Website design', ids:[16,17,18], cover:17}
+];
+const imagePath=i=>`assets/${i}.${i===8?'png':'jpg'}`;function openCategory(group){categories.hidden=true;categoryView.hidden=false;document.querySelector('#category-title').textContent=group.name;gallery.replaceChildren();for(const i of group.ids){const item=document.createElement('article');item.className='work';item.innerHTML=`<div class="frame" tabindex="0" role="button" aria-label="查看作品 ${i}"><img loading="lazy" src="${imagePath(i)}" alt="${group.name}作品 ${i}"></div><div class="caption"><span>${group.name}作品</span><small>${String(i).padStart(2,'0')}</small></div>`;const open=()=>{viewer.querySelector('img').src=imagePath(i);viewer.querySelector('img').alt=`${group.name}作品 ${i}`;viewer.showModal()};const frame=item.querySelector('.frame');frame.onclick=open;frame.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}};gallery.append(item)}document.querySelector('#work').scrollIntoView({behavior:'smooth'});document.querySelector('#back-categories').focus({preventScroll:true})}categories.innerHTML = `
+  <div class="index-wheel">
+    <div class="index-disc" role="group" aria-label="旋转作品分类">
+      <div class="index-core" aria-hidden="true"><strong>作品</strong></div>
+      <div class="index-rotor"></div>
+    </div>
+    <p class="index-guide">悬停暂停 · 点击查看分类</p>
+    <div class="index-tools">
+      <span class="index-count" aria-live="polite"></span>
+      <button type="button" class="index-random">随机探索 <span aria-hidden="true">⤨</span></button>
+    </div>
+  </div>
+  <ul class="index-list" aria-label="全部作品分类"></ul>`;
+
+const rotor = categories.querySelector('.index-rotor');
+const list = categories.querySelector('.index-list');
+const countLabel = categories.querySelector('.index-count');
+const explored = new Set();
+let returnFocus;
+let highlighted;
+
+function highlight(index) {
+  highlighted?.forEach(element => element.classList.remove('is-highlighted'));
+  highlighted = [nodes[index], rows[index]];
+  highlighted.forEach(element => element.classList.add('is-highlighted'));
+}
+
+function browse(index, trigger) {
+  returnFocus = trigger;
+  explored.add(index);
+  updateExplored();
+  openCategory(groups[index]);
+}
+
+function updateExplored() {
+  countLabel.textContent = `已探索 ${explored.size} / ${groups.length}`;
+}
+
+const nodes = groups.map((group, index) => {
+  const node = document.createElement('button');
+  node.type = 'button';
+  node.className = 'index-node';
+  node.setAttribute('aria-label', group.name);
+  node.innerHTML = `<img src="assets/category-${group.cover}.webp" alt="" loading="lazy">`;
+  const angle = index / groups.length * 2 * Math.PI - Math.PI / 2;
+  node.style.left = `${50 + 38 * Math.cos(angle)}%`;
+  node.style.top = `${50 + 38 * Math.sin(angle)}%`;
+  rotor.append(node);
+  return node;
+});
+
+const rows = groups.map(group => {
+  const item = document.createElement('li');
+  const row = document.createElement('button');
+  row.className = 'index-row';
+  row.type = 'button';
+  row.innerHTML = `<span><strong>${group.name}</strong><small lang="en">${group.en}</small></span>
+    <span class="index-size">${String(group.ids.length).padStart(2,'0')} 项</span><span class="index-arrow" aria-hidden="true">↗</span>`;
+  item.append(row);
+  list.append(item);
+  return row;
+});
+
+for (let index = 0; index < groups.length; index++) {
+  for (const button of [nodes[index], rows[index]]) {
+    button.addEventListener('pointerenter', () => highlight(index));
+    button.addEventListener('focus', () => highlight(index));
+    button.addEventListener('click', () => browse(index, button));
+  }
+}
+const randomButton = categories.querySelector('.index-random');
+randomButton.addEventListener('click', () => {
+  const all = groups.map((_, index) => index);
+  const remaining = all.filter(index => !explored.has(index));
+  const pool = remaining.length ? remaining : all;
+  browse(pool[Math.floor(Math.random() * pool.length)], randomButton);
+});
+document.querySelector('#back-categories').onclick = () => {
+  categoryView.hidden = true;
+  categories.hidden = false;
+  (returnFocus || rows[0]).focus({preventScroll:true});
+  document.querySelector('#work').scrollIntoView({behavior:'instant'});
+};
+updateExplored();
+viewer.querySelector('button').onclick=()=>viewer.close();viewer.onclick=e=>{if(e.target===viewer)viewer.close()};const observer=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>observer.observe(e));</script><script type="module">
+const loader=document.querySelector('#loader-screen'), counter=document.querySelector('#load-count');let start=performance.now();function loading(t){let n=Math.min(100,Math.round((t-start)/12));counter.textContent=n;if(n<100)requestAnimationFrame(loading);else loader.classList.add('done')}requestAnimationFrame(loading);setTimeout(()=>loader.classList.add('done'),5000);
+const dot=document.querySelector('#cursor-dot');window.addEventListener('pointermove',e=>{dot.style.left=e.clientX+'px';dot.style.top=e.clientY+'px'});document.querySelectorAll('a,button,.frame').forEach(el=>{el.addEventListener('pointerenter',()=>dot.classList.add('active'));el.addEventListener('pointerleave',()=>dot.classList.remove('active'))});
+if (getComputedStyle(document.querySelector('#particle-canvas')).display !== 'none') try{const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');const canvas=document.querySelector('#particle-canvas'),renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:false});renderer.setPixelRatio(Math.min(devicePixelRatio,1.5));const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(50,innerWidth/innerHeight,.1,100);camera.position.z=16;const count=innerWidth<768?14000:35000, pos=new Float32Array(count*3),shape2=new Float32Array(count*3),shape3=new Float32Array(count*3),random=new Float32Array(count);for(let i=0;i<count;i++){let j=i*3,a=Math.random()*Math.PI*2,b=Math.acos(2*Math.random()-1),r=3.2+(Math.random()-.5)*.28;pos[j]=Math.sin(b)*Math.cos(a)*r;pos[j+1]=Math.cos(b)*r;pos[j+2]=Math.sin(b)*Math.sin(a)*r;let u=Math.random()*Math.PI*2,v=Math.random()*Math.PI*2,R=3.1+.7*Math.cos(v);shape2[j]=R*Math.cos(u);shape2[j+1]=.7*Math.sin(v);shape2[j+2]=R*Math.sin(u);let h=(Math.random()-.5)*7,ang=Math.random()*Math.PI*2,rad=1.5+.4*Math.sin(h*2);shape3[j]=rad*Math.cos(ang);shape3[j+1]=h;shape3[j+2]=rad*Math.sin(ang);random[i]=Math.random()}
+const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('target2',new THREE.BufferAttribute(shape2,3));geo.setAttribute('target3',new THREE.BufferAttribute(shape3,3));geo.setAttribute('seed',new THREE.BufferAttribute(random,1));const uniforms={time:{value:0},progress:{value:0},mouse:{value:new THREE.Vector2(100,100)},pixel:{value:Math.min(devicePixelRatio,1.5)}};const mat=new THREE.ShaderMaterial({uniforms,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,vertexShader:`attribute vec3 target2;attribute vec3 target3;attribute float seed;uniform float time;uniform float progress;uniform vec2 mouse;uniform float pixel;varying float vSeed;void main(){float p=clamp(progress,0.,1.999);float f=fract(p);vec3 a=p<1.?position:target2;vec3 b=p<1.?target2:target3;float wave=pow(sin(smoothstep(0.,1.,f)*3.14159),3.);vec3 point=mix(a,b,smoothstep(0.,1.,f))*(1.+wave*1.6);point+=normalize(position+vec3(.001))*wave*seed*2.;point.x+=sin(time*.5+seed*20.)*.06;point.y+=cos(time*.6+seed*30.)*.06;vec4 view=modelViewMatrix*vec4(point,1.);vec4 clip=projectionMatrix*view;vec2 screen=clip.xy/clip.w;vec2 diff=screen-mouse;float near=1.-smoothstep(0.,.25,length(diff));view.xy+=normalize(diff+vec2(.001))*near*.45;gl_Position=projectionMatrix*view;gl_PointSize=(1.2+seed*2.+near*3.)*pixel;vSeed=seed;}`,fragmentShader:`varying float vSeed;void main(){float d=length(gl_PointCoord-.5);float alpha=smoothstep(.5,.05,d)*(.22+vSeed*.5);gl_FragColor=vec4(mix(vec3(.50,.30,.65),vec3(.28,.83,.69),vSeed),alpha);}`});const cloud=new THREE.Points(geo,mat);scene.add(cloud);let mx=0,my=0,progress=0;window.addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=1-e.clientY/innerHeight*2;uniforms.mouse.value.set(mx,my)});window.addEventListener('pointerleave',()=>uniforms.mouse.value.set(100,100));function resize(){renderer.setSize(innerWidth,innerHeight);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix()}window.addEventListener('resize',resize);resize();let reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;function render(t){let total=document.documentElement.scrollHeight-innerHeight;let target=total?scrollY/total*1.999:0;progress+= (target-progress)*(reduced?1:.06);uniforms.progress.value=progress;uniforms.time.value=reduced?0:t*.001;cloud.rotation.y=reduced?0:Math.sin(t*.0002)*.18;cloud.rotation.z=reduced?0:Math.sin(t*.00015)*.08;let scale=Math.min(1,innerWidth/850);cloud.scale.setScalar(scale);cloud.position.x=innerWidth>768?2.5:0;cloud.position.y=innerWidth>768?.7:1.5;camera.position.x+=(mx*.6-camera.position.x)*.04;camera.position.y+=(my*.6-camera.position.y)*.04;camera.lookAt(0,0,0);renderer.render(scene,camera);requestAnimationFrame(render)}requestAnimationFrame(render)}catch(e){console.warn('Particle effect unavailable:',e)}
+</script><script src="hero.js" defer></script><script src="opening.js" defer></script></body></html>
+
