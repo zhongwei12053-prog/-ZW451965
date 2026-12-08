@@ -237,3 +237,20 @@ footer{border-top:1px solid var(--faint-rule);color:var(--muted);font-size:12px;
 a:focus-visible,button:focus-visible{outline:2px solid #747c61;outline-offset:5px}
 @media(max-width:750px){:root{--section-space:56px}.robot-opening{gap:32px}#opening-title,.cinematic-hero h1{font-size:clamp(38px,10vw,65px)}.index-row{padding:20px 5px}.opening-actions .opening-pill{padding:12px 19px}#work .section-head{margin-bottom:38px}.robot-response{font-size:11px}.ticker{padding-block:14px}}
 @media(prefers-reduced-motion:reduce){.opening-actions a:hover,.hero-work.pill:hover{transform:none}}
+
+/* Larger, viewport-filling hero spreads. */
+:root{--site-width:100%;--site-gutter:clamp(24px,4.5vw,86px);--preview-circle:min(49vw,76svh,780px)}
+#opening,.hero.cinematic-hero,#work.section,#about.section,.ticker,footer{max-width:none;width:100%;margin-inline:0}
+.robot-opening .opening-nav{max-width:none;width:100%;margin-inline:0;left:0;right:0}
+.robot-opening{min-height:100svh;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,3vw,60px);padding-top:calc(var(--nav-height) + 28px);padding-bottom:28px}
+.robot-opening .opening-footer,.robot-opening .robot-stage{align-self:center}
+.robot-stage .robot-button{width:min(100%,var(--preview-circle))}
+.robot-stage .robot-art{padding:0}
+.robot-stage .robot-art img{object-fit:contain;transform:scale(1.12);transform-origin:50% 55%}
+.robot-opening #opening-title{font-size:clamp(52px,6.8vw,112px)}
+.hero.cinematic-hero{min-height:100svh;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);column-gap:clamp(24px,3vw,60px);padding-block:clamp(36px,5svh,68px);grid-template-rows:1fr auto 1fr}
+.hero-editorial{align-self:end}
+.hero-preview{width:min(100%,var(--preview-circle))}
+#top .hero-scenes{width:100%;aspect-ratio:1}
+.cinematic-hero h1{font-size:clamp(52px,6.8vw,112px)}
+@media(max-width:750px){:root{--site-width:100%;--site-gutter:22px;--preview-circle:min(90vw,580px)}.robot-opening{min-height:100svh;padding-top:calc(var(--nav-height) + 22px);gap:25px;padding-bottom:24px}.robot-opening #opening-title,.cinematic-hero h1{font-size:clamp(42px,11vw,72px)}.robot-stage{width:100%}.robot-stage .robot-button{margin-inline:auto}.hero.cinematic-hero{min-height:auto;grid-template-columns:minmax(0,1fr);grid-template-rows:auto;padding-block:40px;gap:24px}.robot-response{margin-inline:auto}.hero-preview{margin-inline:auto}}
