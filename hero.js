@@ -6,6 +6,7 @@ const progress = document.querySelector('#hero-progress');
 const count = document.querySelector('#hero-scene-count');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 const categoryLink = hero.querySelector('.hero-category-link');
+const dockButtons = [...hero.querySelectorAll('.selected-dock [data-scene]')];
 const format = value => String(value).padStart(2, '0');
 progress.max = String((shots.length - 1) * 100);
 let target = 0;
@@ -43,6 +44,7 @@ function render() {
       i ? [document.createElement('br'), document.createTextNode(line)] : [document.createTextNode(line)]));
     caption.textContent = shots[index].dataset.caption || shots[index].dataset.label;
     count.textContent = `${format(index + 1)} / ${format(shots.length)}`;
+    dockButtons.forEach(button => button.toggleAttribute('data-active', Number(button.dataset.scene) === index));
   }
   if (current !== target || renderedVertical !== vertical) frame = requestAnimationFrame(render);
 }
@@ -76,4 +78,9 @@ categoryLink.addEventListener('click', event => {
   }
 });
 progress.addEventListener('input', () => setPlayhead(Number(progress.value) / 100));
+dockButtons.forEach(button => {
+  button.addEventListener('mouseenter', () => setPlayhead(Number(button.dataset.scene)));
+  button.addEventListener('focus', () => setPlayhead(Number(button.dataset.scene)));
+  button.addEventListener('click', () => categoryLink.click());
+});
 setPlayhead(0);
