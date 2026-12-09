@@ -281,3 +281,11 @@ a:focus-visible,button:focus-visible{outline:2px solid #747c61;outline-offset:5p
 footer{background:#e9ebdf;letter-spacing:.025em}
 ::selection{background:#d4ddc1;color:#242a1c}
 @media(max-width:750px){.robot-opening::after{width:32px;height:32px;right:24px;top:calc(var(--nav-height) + 17px)}.robot-stage .robot-button{box-shadow:none}.hero.cinematic-hero{background-image:none}.index-row{padding-left:35px}.index-row::before{top:24px;left:3px}.index-row:hover{padding-left:39px}.about-profile{padding-left:16px}.opening-subtitle::after{margin-top:14px}}
+
+/* A quiet cinematic layer gives the opening more depth while keeping copy readable. */
+.opening-video-layer{inset:0;opacity:.22;mix-blend-mode:multiply;filter:saturate(.65) contrast(.96)}
+.opening-video-layer::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,var(--paper-light) 0%,#f7f5efcc 28%,transparent 66%),linear-gradient(0deg,var(--paper-light) 0%,transparent 36%);pointer-events:none}
+.opening-video-layer video{width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.robot-opening .opening-media{z-index:0}
+.robot-opening .robot-stage,.robot-opening .opening-footer{position:relative;z-index:2}
+@media(max-width:750px){.opening-video-layer{opacity:.16}.opening-video-layer::after{background:linear-gradient(0deg,var(--paper-light) 0%,transparent 52%),linear-gradient(90deg,var(--paper-light) 0%,transparent 72%)}}
